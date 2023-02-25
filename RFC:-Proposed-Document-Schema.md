@@ -1,7 +1,5 @@
-# Proposed Document Schema
-
 *NOTE:* this is just an experimental proposal - I am by no means sure
-of it, or even if it a good idea.
+of it, or even if it is a good idea.
 
 We are already having some pressure to have our model schema be available as
 data - Scott wants such a thing to drive his TOML serializer.
