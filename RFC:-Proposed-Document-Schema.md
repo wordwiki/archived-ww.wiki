@@ -101,8 +101,9 @@ type = "list"
 
    # This is an inline definition of Person - it could also
    # be represented by pulling Person out to a new .toml file -
-   # but I think inline entities are important so that complex
-   # things like schemas can be seen in one block.
+   # but I think support for defining nested entities inline is 
+   # important so that complex things like lexemes can be defined
+   # in one file.
    [[field.field]]
    id = 15
    name = "parent_name"
