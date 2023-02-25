@@ -29,7 +29,7 @@ There is an existing format for this kind of thing:
 [json-schema](https://json-schema.org/)
 
 While this format was not designed for our data model (for example, how are
-references typed?) - but it probably could be made to work.  It is also a
+references typed?) - it probably could be made to work.  It is also a
 lot more complicated than we need - our data model is a subset of JSON.  But
 this is still a possible choice.
 
@@ -61,7 +61,7 @@ optional fields.
 Additional information in the .toml version is that the width is an
 'integer' (not a ts number) and that the parents list is represented
 inline.  Similarly, we could add other features, like length
-restrictions, or a set of possible values for an enum type.
+restrictions, or a set of possible values for an enum type etc.
 
 This is schema/person-1.toml:
 
@@ -180,7 +180,8 @@ version:
 ]
 ```
 
-```
+There is nothing surprising here - this is pretty much how you would expect a schema to be
+represented (which is not as apparent in the toml version).
 
 ## Meta schema (schema for schema)
 
