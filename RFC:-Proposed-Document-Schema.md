@@ -192,7 +192,7 @@ far).
 The meta schema will need some loading or definition magic for the usual
 chicken-and-egg reasons (it is typed by itself).
 
-in file: 'schema/field-1.toml'
+in file: 'schema/schema-1.toml'
 
 ```toml
 [[field]]
@@ -218,5 +218,5 @@ type = "string"
 [[field]]
 name = "fields"
 type = "list"
-target_type = "field-1"
+target_type = "schema-1"
 ```
