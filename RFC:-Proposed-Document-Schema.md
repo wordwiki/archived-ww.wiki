@@ -221,3 +221,9 @@ name = "fields"
 type = "list"
 target_type = "schema-1"
 ```
+
+## Associating schemas with collections
+
+There will also need to be some mechanism for associating schemas with collections.   
+(ie. how do we know that migmaq/entries is typed by schema/entries-1.toml - perhaps 
+for the builtin types it can be builtin - but still need an extension mechanism for user added types).
